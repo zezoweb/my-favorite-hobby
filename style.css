@@ -1,0 +1,26 @@
+
+body {
+     align-items: flex-start;
+     margin-left: 50px;
+
+     background-color: rgb(10, 128, 112);
+
+     font-family: "Montserrat", sans-serif;
+     color: white;
+}
+
+
+img {
+    height: 200px;
+    width: 300px;
+}
+
+h1 {
+
+    text-decoration: underline;
+}
+
+h3 {
+
+    text-decoration: underline;
+}
